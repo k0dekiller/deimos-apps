@@ -1,0 +1,2 @@
+# Lines starting with "#" and empty lines will be treated as comments.
+# Read CONTRIBUTING.md for a guide on how to publish your app here.
