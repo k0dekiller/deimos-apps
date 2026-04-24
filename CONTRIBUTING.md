@@ -8,7 +8,7 @@ To publish an app, you must first meet a few requirements:
 - It shouldn't touch the OS or other apps in any way without user approval. **OS and app patchers should insert a disclaimer on app start**.
 - It shouldn't directly harm the hardware in any way without user approval.
 
-Once you meet all of these rules you can finally make a pull request that adds a line to `index.txt` that contains `<user>/<repo> <app_name>`, where `user` is the repository owner, `repo` is the repository name and `app_name` is the name you gave to the app's source code file **stripped of its extension**.
+Once you meet all of these rules you can finally make a pull request that adds a line to `index.txt` that contains `<user>/<repo> <app_name>`, where `user` is the repository owner, `repo` is the repository name and `app_name` is the name you gave to the app's source code file **stripped of its extension** (will default to `main` if not specified).
 
 # Reporting apps
 If you found an app that breaks one or more of the above rules, please create a pull request that removes it from `index.txt` and describes what rules it's breaking. If it's actually breaking the rules, the pull request will be accepted, otherwise it will be rejected.
