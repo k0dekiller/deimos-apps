@@ -2,7 +2,6 @@
 To publish an app, you must first meet a few requirements:
 - It should contain documentation either in the `README.md` file, in that repo's GitHub Wiki, or as a link to another website that provides it.
 - It should provide some feedback that the app has launched correctly.
-- It shouldn't help people cheat in exams.
 - It should be cross-compatible across official Deimos ports, unless it requires a specific type of hardware to work.
 - It should work on both Raspberry Pi Pico and Raspberry Pi Pico W unless it requires WiFi functionality to work.
 - It shouldn't touch the OS or other apps in any way without user approval. **OS and app patchers should insert a disclaimer on app start**.
