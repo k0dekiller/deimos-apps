@@ -7,6 +7,7 @@ To publish an app, you must first meet a few requirements:
 - It should work on both Raspberry Pi Pico and Raspberry Pi Pico W unless it requires WiFi functionality to work.
 - It shouldn't touch the OS or other apps in any way without user approval. **OS and app patchers should insert a disclaimer on app start**.
 - It shouldn't directly harm the hardware in any way without user approval.
+
 Once you meet all of these rules you can finally make a pull request that adds a line to `index.txt` that contains `<user>/<repo> <app_name>`, where `user` is the repository owner, `repo` is the repository name and `app_name` is the name you gave to the app's source code file **stripped of its extension**.
 
 # Reporting apps
